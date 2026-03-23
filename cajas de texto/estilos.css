@@ -1,0 +1,51 @@
+ @charset "utf-8";
+/* CSS Document */
+body { 
+background-color: palegoldenrod; 
+h1 {
+  background-image: url("textura1.jpg");
+}
+		h1 { 
+text-align: center; 
+color: brown; 
+} 
+		h1 { 
+height: 50px; 
+width: 100%; 
+border: 1px solid #4CAF50; 
+			margin: 20px;
+			padding: 50px;
+} 
+	h1 { 
+  font-size: 40px; 
+}
+	h1{
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+div {
+	color: brown;
+	text-align: center;
+  background-color: rosybrown;
+  width: 600px;
+  border: 1px solid red;
+  padding: 50px;
+  margin: 20px;
+	font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif"; 
+	text-align: left;
+}
+		p.outset {border-style: outset;}
+		p {
+	color: wheat;
+	text-align: center;
+  background-color: black;
+  width: 600px;
+  padding: 10px;
+  margin: 20px;
+}
+		p {  
+font-size: 20px; 
+			text-align: left;
+}
+	p { 
+font-family: Tahoma, Verdana, sans-serif; 
+}
